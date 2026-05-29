@@ -1,0 +1,9 @@
+[package]
+name = "tropical-algebra"
+version = "0.1.0"
+edition = "2021"
+description = "Tropical algebra (max-plus semiring) with spectral analysis, polynomial roots, and ReLU network equivalence — pure Rust"
+license = "MIT"
+
+[dev-dependencies]
+approx = "0.5"
