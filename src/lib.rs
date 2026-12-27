@@ -286,8 +286,8 @@ pub fn tropical_eigenvalue(m: &TropicalMatrix) -> f64 {
     let mut best = f64::NEG_INFINITY;
     let mut power = m.clone();
     for p in 1..=n {
-        for i in 0..n {
-            let v = power.data[i][i];
+        for (i, row) in power.data.iter().enumerate() {
+            let v = row[i];
             if v.is_finite() {
                 best = best.max(v / p as f64);
             }
@@ -320,8 +320,8 @@ pub fn tropical_min_cycle_mean(m: &TropicalMatrix) -> f64 {
     let min_m = power.clone();
     let mut best = f64::INFINITY;
     for p in 1..=n {
-        for i in 0..n {
-            let v = power.data[i][i];
+        for (i, row) in power.data.iter().enumerate() {
+            let v = row[i];
             if v.is_finite() {
                 best = best.min(v / p as f64);
             }
