@@ -117,8 +117,8 @@ impl TropicalMatrix {
     /// `n × n` tropical identity (0 on diagonal, −∞ elsewhere).
     pub fn identity(n: usize) -> Self {
         let mut m = Self::zeros(n);
-        for i in 0..n {
-            m.data[i][i] = 0.0;
+        for (i, row) in m.data.iter_mut().enumerate() {
+            row[i] = 0.0;
         }
         m
     }
