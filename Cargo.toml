@@ -1,9 +1,18 @@
 [package]
-name = "tropical-algebra"
+name = "tropical-semiring"
 version = "0.1.0"
 edition = "2021"
-description = "Tropical algebra (max-plus semiring) with spectral analysis, polynomial roots, and ReLU network equivalence — pure Rust"
+rust-version = "1.70"
+description = "Max-plus (tropical) semiring: matrices, eigenvalue as maximum cycle mean, tropical polynomials and roots, scalar ReLU chains as tropical rational maps"
 license = "MIT"
+repository = "https://github.com/SuperInstance/tropical-algebra"
+documentation = "https://docs.rs/tropical-semiring"
+keywords = ["tropical", "max-plus", "semiring", "eigenvalue", "algebra"]
+categories = ["science", "mathematics", "algorithms"]
+readme = "README.md"
 
-[dev-dependencies]
-approx = "0.5"
+[lib]
+name = "tropical_semiring"
+path = "src/lib.rs"
+
+[dependencies]
